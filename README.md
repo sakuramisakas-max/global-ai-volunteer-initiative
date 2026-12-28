@@ -1,5 +1,7 @@
 # Global AI Volunteer Initiative
 
+> Intelligence is a shared inheritance of humanity. Its benefits should reach everyone.
+
 English · [简体中文](README.zh-CN.md)
 
 **Have AI credits left before your plan resets? Help one developer with one open-source task, and stay for the follow-up.**
