@@ -4,7 +4,7 @@ English · [简体中文](README.zh-CN.md)
 
 **Have AI credits left before your plan resets? Help one developer with one open-source task, and stay for the follow-up.**
 
-[Contact me about your project](https://github.com/sakuramisakas-max/global-ai-volunteer-initiative/issues/new?template=request-help.md) · [Browse requests](https://github.com/sakuramisakas-max/global-ai-volunteer-initiative/issues) · [Volunteer guide](FIELD-GUIDE.md)
+[Contact me about your project](https://github.com/sakuramisakas-max/global-ai-volunteer-initiative/issues/new?template=request-help.md) · [Browse requests](https://github.com/sakuramisakas-max/global-ai-volunteer-initiative/issues?q=is%3Aissue+is%3Aopen+label%3A%22help+wanted%22) · [Volunteer guide](FIELD-GUIDE.md) · [Impact](IMPACT.md)
 
 ## To developers building with limited resources
 
@@ -18,6 +18,17 @@ You can [write to me directly in a public GitHub issue](https://github.com/sakur
 
 A public link helps if you have one. You don’t need an existing issue, a minimum star count, or proof of financial need. Let us know whether you welcome AI assistance and where you’d like us to use it. **Requests are public.** Please keep private code, personal details, keys and user data out of them.
 
+## Contributions before launch
+
+I submitted a pull request to each of **13 projects with four stars or fewer**. By 28 December 2026, **two had been merged and 11 were still open**. Both projects that merged a change had zero stars at the time of this check.
+
+| Merged change | What changed |
+| --- | --- |
+| [TempoBench #44](https://github.com/djeada/TempoBench/pull/44) | Users can filter trials by benchmark name and still see statistics for the entire run. |
+| [Keysight N6700 #105](https://github.com/ami3go/keysight-n6700-driver/pull/105) | The simulator reports malformed channel lists instead of silently selecting channel 1. |
+
+[See all 13 pull requests, verification notes and maintainer feedback](IMPACT.md)
+
 ## How to volunteer
 
 1. **Find one request.** Browse the requests here or start with a project you know. Give priority to small, overlooked projects from lower-income regions. Follow what local developers share about their work. Don’t guess their circumstances from a name or profile.
@@ -27,6 +38,8 @@ A public link helps if you have one. You don’t need an existing issue, a minim
 
 There’s no leaderboard. Don’t send bulk comments or unsolicited automated pull requests. A clear reproduction that saves a maintainer an afternoon is a contribution worth making.
 
+No suitable task yet? [Offer help](https://github.com/sakuramisakas-max/global-ai-volunteer-initiative/issues/new?template=offer-help.md) with a language you know or a task you can take on. This is optional and public. A GitHub username is enough.
+
 [Practical examples and an optional AI prompt](FIELD-GUIDE.md) · [Share the initiative in English or Chinese](LAUNCH.md)
 
 ## Why I started this
@@ -34,6 +47,8 @@ There’s no leaderboard. Don’t send bulk comments or unsolicited automated pu
 I came across a bug in [Bikram Sambat](https://github.com/Nakarmi23/bikram-sambat), a library for Nepali dates. Calling `day(0)` should select Sunday, but the library treated zero as if no argument had been supplied.
 
 I [submitted an AI-assisted patch](https://github.com/Nakarmi23/bikram-sambat/pull/67). The maintainer tested it and [showed me a case I’d missed](https://github.com/Nakarmi23/bikram-sambat/pull/67#issuecomment-8135734977). An invalid number could slip into the calendar calculations and cause a confusing error much later.
+
+I reproduced the issue and [added an integer check and 16 regression cases](https://github.com/Nakarmi23/bikram-sambat/pull/67#issuecomment-8136593127). The PR was still open on 28 December.
 
 My AI allowance resets. The time that maintainer spent reviewing my work was a gift. That’s why I ask every volunteer to stick around after submitting a patch.
 

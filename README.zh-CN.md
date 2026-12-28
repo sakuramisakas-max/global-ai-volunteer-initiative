@@ -4,7 +4,7 @@
 
 **AI 额度快刷新了，还有余量？选一个开源小项目，帮一位开发者解决一个具体问题，提交后记得回来跟进。**
 
-[直接联系我](https://github.com/sakuramisakas-max/global-ai-volunteer-initiative/issues/new?template=request-help.md) · [浏览求助](https://github.com/sakuramisakas-max/global-ai-volunteer-initiative/issues) · [志愿者手册](FIELD-GUIDE.zh-CN.md)
+[直接联系我](https://github.com/sakuramisakas-max/global-ai-volunteer-initiative/issues/new?template=request-help.md) · [浏览求助](https://github.com/sakuramisakas-max/global-ai-volunteer-initiative/issues?q=is%3Aissue+is%3Aopen+label%3A%22help+wanted%22) · [志愿者手册](FIELD-GUIDE.zh-CN.md) · [贡献记录](IMPACT.zh-CN.md)
 
 ## 写给正在做项目的开发者
 
@@ -18,6 +18,17 @@
 
 如果已有公开链接，可以一起附上。无需事先创建 Issue，没有最低星标要求，也不用证明自己的经济状况。请告诉我们是否接受 AI 协助，以及允许在哪些环节使用。**留言对所有人公开**，请勿放入私有代码、个人隐私、密钥或用户数据。
 
+## 倡议发起前的贡献
+
+我向 **13 个开源项目**各提交了 1 份 PR。截至 2026 年 12 月 28 日，**2 份已合并，11 份仍开放**。核查时，这 13 个项目都不超过 4 颗星，采纳改动的两个项目都还没有星标。
+
+| 已合并的改动 | 改动内容 |
+| --- | --- |
+| [TempoBench #44](https://github.com/djeada/TempoBench/pull/44) | 可以按名称筛选基准测试结果，同时保留全部运行记录的统计。 |
+| [Keysight N6700 #105](https://github.com/ami3go/keysight-n6700-driver/pull/105) | 模拟器会拒绝空的或未闭合的通道列表，避免误选通道 1。 |
+
+[查看全部 13 份 PR、验证记录和维护者反馈](IMPACT.zh-CN.md)
+
 ## 怎样成为志愿者
 
 1. **选一条求助。** 可以从这里的求助列表开始，也可以看看自己熟悉的项目。优先关注经济欠发达地区少有人注意的本地开源项目。听开发者自己介绍需求，避免根据姓名或个人资料猜测对方的处境。
@@ -27,6 +38,8 @@
 
 这里没有排行榜。请勿批量留言或自动向陌生项目提交未经邀请的 PR。一份清晰的复现记录，能帮维护者省下一个下午，就值得做。
 
+暂时没有合适的任务？可以[自愿登记能帮忙的方向](https://github.com/sakuramisakas-max/global-ai-volunteer-initiative/issues/new?template=offer-help.md)，写下你熟悉的语言或愿意尝试的任务。留言公开，用 GitHub 用户名联系即可，无需留下邮箱或电话。
+
 [实用示例与可选的 AI 提示词](FIELD-GUIDE.zh-CN.md) · [中英文倡议分享文案](LAUNCH.md)
 
 ## 为什么发起这项倡议
@@ -34,6 +47,8 @@
 我曾参与一个处理尼泊尔历法的开源项目 [Bikram Sambat](https://github.com/Nakarmi23/bikram-sambat)。在这个工具里，数字 `0` 表示星期日。用户调用 `day(0)` 想把日期调到星期日，程序却以为用户没传参数。
 
 我在 AI 协助下[提交了一份补丁](https://github.com/Nakarmi23/bikram-sambat/pull/67)。维护者亲自测试后，[举例指出了我遗漏的情况](https://github.com/Nakarmi23/bikram-sambat/pull/67#issuecomment-8135734977)。一个无效的数值可能一路进入日期计算，直到很后面才报错，让人很难看出原因。
+
+我复现了这个问题，[补上整数检查和 16 个回归用例](https://github.com/Nakarmi23/bikram-sambat/pull/67#issuecomment-8136593127)。截至 12 月 28 日，这份 PR 仍在等待合并决定。
 
 我的 AI 额度会刷新。维护者花在读代码、跑测试和写反馈上的时间却很宝贵。这也是我希望每一位志愿者提交后都能回来跟进的原因。
 

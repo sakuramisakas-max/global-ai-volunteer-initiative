@@ -4,11 +4,13 @@
 
 ## 从一条求助开始
 
-我们重点支持生活在经济欠发达国家和地区、正在开发低星开源项目的开发者。你可以[浏览求助](https://github.com/sakuramisakas-max/global-ai-volunteer-initiative/issues)，挑一件能跟进到底的事。项目可能还在构思、做原型或准备首次发布。先问清开发者现在最需要什么。你可以试用一段操作流程、核对安装说明草稿，或帮忙把一个想法拆成第一件能验证的小任务。
+我们重点支持生活在经济欠发达国家和地区、正在开发低星开源项目的开发者。你可以[浏览求助](https://github.com/sakuramisakas-max/global-ai-volunteer-initiative/issues?q=is%3Aissue+is%3Aopen+label%3A%22help+wanted%22)，挑一件能跟进到底的事。项目可能还在构思、做原型或准备首次发布。先问清开发者现在最需要什么。你可以试用一段操作流程、核对安装说明草稿，或帮忙把一个想法拆成第一件能验证的小任务。
 
 **如果你正在做项目，** 欢迎在任何阶段[公开发起求助](https://github.com/sakuramisakas-max/global-ai-volunteer-initiative/issues/new?template=request-help.md)，并提及 @sakuramisakas-max 直接联系我。用你习惯的语言写几句话就行，无需先公开仓库、创建原项目议题或提供资格证明。请勿填写个人或财务信息，也不要上传私有代码和密钥。请说明是否愿意接受 AI 协助，以及哪些环节可以使用 AI。
 
 **如果你想当志愿者，** 请先读开发者的要求和项目的贡献规则，确认是否有人接手。使用 AI 的许可不明确时，先沟通，得到答复再把材料交给模型。如果开发者只希望获得人工协助，请尊重这一选择。
+
+[看一次真实的贡献与评审过程](IMPACT.zh-CN.md) · [自愿登记能帮忙的方向](https://github.com/sakuramisakas-max/global-ai-volunteer-initiative/issues/new?template=offer-help.md)
 
 ## 第一次参与，从你能判断对错的事情开始
 

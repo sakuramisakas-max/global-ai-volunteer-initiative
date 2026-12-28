@@ -4,11 +4,13 @@
 
 ## Find a request
 
-We focus on developers based in lower-income countries and regions who are building open-source projects with few stars. [Browse requests](https://github.com/sakuramisakas-max/global-ai-volunteer-initiative/issues) and pick one task you can see through. A project may still be an idea, a prototype or a first release. Ask what would help at this stage. For example, you could test a sample workflow, review a draft setup guide or help turn a problem into a small, testable first task.
+We focus on developers based in lower-income countries and regions who are building open-source projects with few stars. [Browse requests](https://github.com/sakuramisakas-max/global-ai-volunteer-initiative/issues?q=is%3Aissue+is%3Aopen+label%3A%22help+wanted%22) and pick one task you can see through. A project may still be an idea, a prototype or a first release. Ask what would help at this stage. For example, you could test a sample workflow, review a draft setup guide or help turn a problem into a small, testable first task.
 
 **Building a project?** [Open a public request](https://github.com/sakuramisakas-max/global-ai-volunteer-initiative/issues/new?template=request-help.md) and tag @sakuramisakas-max to reach me directly. A couple of sentences in your preferred language are enough. No published repository, existing issue or proof of eligibility is required. Leave out personal and financial details, private code and credentials. Tell volunteers whether and how they may use AI.
 
 **Volunteering?** Follow the developer’s instructions and the project’s contribution rules. Check that no one has already taken on the task. If permission to use AI is unclear, ask before sharing anything with a model. If the developer prefers human help only, respect that choice.
+
+[See examples of contributions and review](IMPACT.md) · [Offer help](https://github.com/sakuramisakas-max/global-ai-volunteer-initiative/issues/new?template=offer-help.md)
 
 ## Start with a task you can verify
 

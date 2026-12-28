@@ -2,6 +2,7 @@
 name: "Ask for help / 寻求协助"
 about: "Any stage, from an idea to a released project / 构思、开发、上线后都可以联系"
 title: ""
+labels: "help wanted"
 ---
 
 Hi @sakuramisakas-max 👋
